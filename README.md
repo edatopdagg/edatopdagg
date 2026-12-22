@@ -1,6 +1,6 @@
 <!-- Pastel Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:F9A8D4,100:93C5FD&height=210&section=header&text=Eda%20Topda%C4%9F&fontSize=54&fontColor=1E1B4B&fontAlignY=38&desc=Computer%20Engineer%20%7C%20AI%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20FPGA%20%26%20SDR&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:C4B5FD,50:F9A8D4,100:93C5FD&height=210&section=header&text=Eda%20Nur%20Topda%C4%9F&fontSize=50&fontColor=1E1B4B&fontAlignY=38&desc=Computer%20Engineer%20%7C%20AI%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20FPGA%20%26%20SDR&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Animated Typing Subtitle -->
@@ -144,6 +144,17 @@ Gerçek dünya problemlerine yönelik uçtan uca yazılım sistemleri geliştiri
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=edatopdagg&hide_border=true&background=1E1E2E&ring=C4B5FD&fire=F9A8D4&currStreakLabel=93C5FD&sideLabels=CDD6F4&dates=A6ADC8&currStreakNum=CDD6F4&sideNums=CDD6F4" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<!-- Pastel Contribution Snake Animation -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/edatopdagg/edatopdagg/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/edatopdagg/edatopdagg/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/edatopdagg/edatopdagg/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
 
 <br/>
