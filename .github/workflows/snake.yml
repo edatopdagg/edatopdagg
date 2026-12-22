@@ -1,0 +1,37 @@
+name: Generate Pastel Snake Animation
+
+on:
+  # Her gün gece yarısı otomatik güncellenir
+  schedule:
+    - cron: "0 0 * * *"
+  # Manuel olarak Actions sekmesinden çalıştırabilmek için
+  workflow_dispatch:
+  # main branch'ine push yapıldığında çalışır
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate pastel snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#F472B6&color_dots=#F3F4F6,#DDD6FE,#C4B5FD,#A78BFA,#93C5FD
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#F9A8D4&color_dots=#1E1E2E,#4C1D95,#7C3AED,#C4B5FD,#93C5FD
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
